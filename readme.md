@@ -15,7 +15,7 @@
 
 ## 项目目录结构示例
 
-
+```
  ├─ poppler-25.11.0/             ← Poppler 工具，用于 PDF 转图片
  │  ├─ Library/
  │  │  ├─ bin/
@@ -32,7 +32,7 @@
  ├─ readme.txt                     ← 说明文件
  ├─ shell.py                       ← Python 脚本源文件
  └─ shell.spec                     ← PyInstaller 打包配置文件
-
+```
 ---
 
 ## 使用方式
